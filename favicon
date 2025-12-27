@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SuperMartino11 - Sito Ufficiale</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+
+    <style>
+        body {
+            font-family: "Trebuchet MS", sans-serif;
+            background: url("Sfondo.svg") no-repeat center center fixed;
+            background-size: cover;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #ff9f00;
+            color: white;
+            text-align: center;
+            padding: 40px 10px;
+            font-size: 32px;
+            font-weight: bold;
+            border-bottom: 5px solid #e08600;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #ff9f00;
+            font-size: 26px;
+            border-left: 8px solid #ff9f00;
+            padding-left: 10px;
+            margin-top: 30px;
+        }
+
+        .link-box {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 10px 0;
+            box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+            font-size: 20px;
+        }
+
+        a {
+            color: #0077ff;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+            
+            .container {
+                margin: 10px;
+                padding: 15px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+
+            .link-box {
+                font-size: 18px;
+                padding: 12px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                font-size: 20px;
+            }
+
+            .link-box {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    Benvenuto nel sito di SuperMartino11!
+</header>
+
+<div class="container">
+
+    <h2>Account ufficiale Wahoooo!™</h2>
+    <div class="link-box">
+        🔗 <a href="https://scratch.mit.edu/users/SuperMartino11/" target="_blank">
+        Visita il profilo ufficiale su Scratch!</a>
+    </div>
+
+            <div class="link-box">
+        🔗 <a href="https://scratch.mit.edu/studios/35971973" target="_blank">
+        Visita lo studio ufficiale!</a>
+        </div>
+    
+        <h2>Consiglia un'animazione per SuperMartino11!</h2>
+    <div class="link-box">
+        🔗 <a href="https://scratch.mit.edu/projects/1259888002/" target="_blank">
+        Invia un consiglio a SuperMartino11!™</a>
+    </div>
+
+    <div class="link-box">
+        Ora puoi consigliare un'animazione da pubblicare per SuperMartino11 se l'accetta, la trovi su Scratch! E sarai emozionato!
+    </div>
+    
+    <h2>Amici:</h2>
+
+    <div class="link-box">Davidaz10 – <a href="https://scratch.mit.edu/users/Davidaz10/" target="_blank">Profilo</a></div>
+    <div class="link-box">Leototaltube_14 – <a href="https://scratch.mit.edu/users/Leototaltube_14/" target="_blank">Profilo</a></div>
+    <div class="link-box">gigimergigi – <a href="https://scratch.mit.edu/users/gigimergigi/" target="_blank">Profilo</a></div>
+    <div class="link-box">pitchproductions – <a href="https://scratch.mit.edu/users/Leototaltube_14/" target="_blank">Profilo</a></div>
+    <div class="link-box">criocraft – <a href="https://scratch.mit.edu/users/criocraft/" target="_blank">Profilo</a></div>
+    <div class="link-box">paparello14 – <a href="https://scratch.mit.edu/users/paparello14/" target="_blank">Profilo</a></div>
+    <div class="link-box">Ciaone12 – <a href="https://scratch.mit.edu/users/ciaone12/" target="_blank">Profilo</a></div>
+    <div class="link-box">pitchproductions – <a href="https://scratch.mit.edu/users/pitchproductions/" target="_blank">Profilo</a></div>
+    <div class="link-box">der400 – <a href="https://scratch.mit.edu/users/der400/" target="_blank">Profilo</a></div>
+    <div class="link-box">1Italian_Goomy – <a href="https://scratch.mit.edu/users/Italian_Goomy/" target="_blank">Profilo</a></div>
+    <div class="link-box">Kendalax – <a href="https://scratch.mit.edu/users/Kendalax/" target="_blank">Profilo</a></div>
+    <div class="link-box">ForestGecko46 – <a href="https://scratch.mit.edu/users/Kendalax/" target="_blank">Profilo</a></div>
+
+    <h2>Storia di SuperMartino11</h2>
+    <div class="link-box">
+        Nel 10 Novembre 2024, Un ragazzo di nome: "Martino Rannuncolo", ha aperto un canale Scratch facendo spopolarità sulla rete! Dal dicembre del 2025 è riuscito a fare più di 600 follower!
+        Il suo personaggio principale si chiama: "Marti". Si definisce un omino come Scottecs con la corona. 
+    </div>
+
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
